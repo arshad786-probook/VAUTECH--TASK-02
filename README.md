@@ -51,8 +51,6 @@ import pandas as pd
 import numpy as np
 ```
 
-![Screenshot](images/import_libraries.png)
-
 ---
 
 ## Step 2: Load Dataset
@@ -63,8 +61,6 @@ data = pd.read_csv("dataset.csv")
 print(data.head())
 ```
 
-![Screenshot](images/load_dataset.png)
-
 ---
 
 ## Step 3: Identify Missing Values
@@ -72,8 +68,6 @@ print(data.head())
 ```python
 print(data.isnull().sum())
 ```
-
-![Screenshot](images/missing_values.png)
 
 ---
 
@@ -85,8 +79,6 @@ data = data.drop_duplicates()
 print(data)
 ```
 
-![Screenshot](images/remove_duplicates.png)
-
 ---
 
 ## Step 5: Handle Missing Data
@@ -96,8 +88,6 @@ data = data.dropna()
 
 print(data)
 ```
-
-![Screenshot](images/handle_missing.png)
 
 ---
 
@@ -109,8 +99,6 @@ data["Age"] = data["Age"].replace(0, np.nan)
 print(data)
 ```
 
-![Screenshot](images/fix_data.png)
-
 ---
 
 ## Step 7: Save Cleaned Dataset
@@ -120,8 +108,6 @@ data.to_csv("cleaned_dataset.csv", index=False)
 
 print("Cleaned dataset saved successfully.")
 ```
-
-![Screenshot](images/save_dataset.png)
 
 ---
 
